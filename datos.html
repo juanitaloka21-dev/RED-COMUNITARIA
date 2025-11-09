@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datos | Red Comunitaria</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body class="datos">
+
+
+
+<!-- HEADER -->
+ <header class="navbar">
+  <div class="navbar-container container">
+    <h1 class="logo">Red Comunitaria</h1>
+
+    <button class="hamburger" aria-label="Abrir menú">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <nav class="mobile-menu">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="desarrollo.html">Proyectos</a></li>
+        <li><a href="interactividad.html">Participa</a></li>
+        <li><a href="resultados.html">Resultados</a></li>
+        <li><a href="impacto.html">Impacto</a></li>
+        <li><a href="datos.html" class="active">Datos</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+  <section class="datos fade-in">
+    <div class="container">
+      <h2>Situación de la conectividad en Colombia</h2>
+      <p>La brecha digital sigue siendo un reto. Algunos datos clave y desafíos que enfrentan las redes comunitarias:</p>
+
+      <ul>
+        <li>59,5 % de los hogares cuentan con acceso a internet (2022); en zonas rurales solo el 32,2 % de hogares tiene conexión.</li>
+        <li>Departamentos líderes en conectividad: Bogotá 81,5 %; rezagados: Vichada 10‑18 %.</li>
+        <li>40,11 millones de conexiones móviles y 8,89 millones fijas residenciales en 2022.</li>
+        <li>Comparación urbano vs rural: 67,5 % vs 32,2 % de cobertura.</li>
+      </ul>
+
+
+      <section class="mapa-cobertura fade-in">
+  <h2>Mapa de Cobertura de Internet en Colombia</h2>
+  <p>Explora las regiones con mayor avance en conectividad y los esfuerzos comunitarios que impulsan la Red.</p>
+
+  <div class="mapa-container">
+  <img src="img/mapa cobertura.jpg" alt="Mapa de cobertura de internet" class="mapa" loading="lazy" />
+
+    <!-- Puntos interactivos -->
+    <div class="punto bogota" data-text="Bogotá: 98% de cobertura — Centro de innovación digital y conectividad urbana."></div>
+    <div class="punto antioquia" data-text="Antioquia: 85% — Expansión constante en zonas rurales mediante redes comunitarias."></div>
+    <div class="punto cauca" data-text="Cauca: 60% — Avances gracias a proyectos de conectividad indígena y campesina."></div>
+    <div class="punto guajira" data-text="La Guajira: 40% — Retos por la dispersión geográfica, pero con alto compromiso comunitario."></div>
+  </div>
+</section>
+
+      
+
+      <h3>Errores frecuentes y dificultades en las redes comunitarias</h3>
+      <table class="table-stats">
+        <thead>
+          <tr>
+            <th>Error o problema</th>
+            <th>Impacto</th>
+            <th>Solución sugerida</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fallas de hardware en nodos locales</td>
+            <td>Interrupción de la conectividad en la comunidad</td>
+            <td>Capacitación de los miembros para mantenimiento y reemplazo rápido</td>
+          </tr>
+          <tr>
+            <td>Configuración incorrecta de routers</td>
+            <td>Redes lentas o caída de servicio</td>
+            <td>Documentación clara y guías de instalación paso a paso</td>
+          </tr>
+          <tr>
+            <td>Interferencia de señales o distancias largas</td>
+            <td>Pérdida de señal y baja cobertura</td>
+            <td>Uso de antenas direccionales y repetidores estratégicos</td>
+          </tr>
+          <tr>
+            <td>Falta de financiación o recursos</td>
+            <td>Imposibilidad de expandir o mantener la red</td>
+            <td>Gestión de proyectos con apoyo de ONGs y entidades locales</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Indicadores de éxito</h3>
+      <ul>
+        <li>+40 redes comunitarias activas en Colombia (2025).</li>
+        <li>Más de 12.000 personas conectadas mediante infraestructura autogestionada.</li>
+        <li>Colaboración con organizaciones como <strong>Colnodo, APC y Redes Comunitarias Colombia</strong>.</li>
+        <li>Reducción de la brecha digital en zonas rurales mediante educación y capacitación.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer fade-in">
+  <div class="container">
+    <p>&copy; 2025 Red Comunitaria | Inspirado por experiencias de Colnodo y Redes Comunitarias Colombia</p>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+    
